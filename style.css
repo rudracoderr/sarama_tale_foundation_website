@@ -1,0 +1,135 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1b5e20, #4caf50);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 15px;
+}
+
+/* MAIN CARD */
+.card {
+  background: #ffffff;
+  width: 100%;
+  max-width: 420px;
+  border-radius: 18px;
+  padding: 28px 22px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  animation: fadeUp 0.8s ease;
+}
+
+/* LOGO */
+.logo {
+  width: 60px;
+  height: 60px;
+  margin: 0 auto 15px;
+  background: #e8f5e9;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+}
+
+/* TEXT */
+h1 {
+  font-size: 1.8rem;
+  color: #1b5e20;
+  margin-bottom: 10px;
+}
+
+p {
+  font-size: 0.95rem;
+  color: #555;
+  line-height: 1.5;
+  margin-bottom: 22px;
+}
+
+/* TIMER */
+.timer {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-bottom: 22px;
+}
+
+.timer div {
+  background: #f1f8f4;
+  padding: 10px 0;
+  border-radius: 10px;
+}
+
+.timer span {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #2e7d32;
+}
+
+.timer small {
+  font-size: 0.7rem;
+  color: #555;
+}
+
+/* EMAIL FORM */
+.notify {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.notify input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  outline: none;
+  font-size: 0.9rem;
+}
+
+.notify button {
+  padding: 12px 16px;
+  background: #2e7d32;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.notify button:hover {
+  background: #1b5e20;
+}
+
+/* FOOTER */
+footer {
+  font-size: 0.8rem;
+  color: #888;
+}
+
+/* ANIMATION */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* TABLET & DESKTOP */
+@media (min-width: 768px) {
+  .card {
+    padding: 35px;
+  }
+}
